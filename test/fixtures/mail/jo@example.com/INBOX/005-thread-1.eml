@@ -1,0 +1,18 @@
+From: Sid Example <sid@example.com>
+To: Jo Example <jo@example.com>
+Cc: Dan Example <dan@example.com>
+Subject: Server migration plan
+Date: Tue, 06 Oct 2026 09:00:00 +0000
+Message-ID: <mig-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Here is the plan for moving mail to the new box:
+
+1. Copy the Maildirs.
+2. Switch DNS.
+3. Turn off SquirrelMail.
+
+Comments?
+

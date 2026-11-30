@@ -1,0 +1,22 @@
+From: Bea Example <bea@example.org>
+To: Jo Example <jo@example.com>
+Subject: Photo from the garden
+Date: Sun, 04 Oct 2026 18:45:00 +0000
+Message-ID: <garden-7@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="rel-01"; type="text/html"
+
+--rel-01
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html><body><p>The tomatoes came in at last!</p><p><img src="cid:tomato-1@example.org" alt="tomato"></p><p>B.</p></body></html>
+--rel-01
+Content-Type: image/png; name="tomato.png"
+Content-Transfer-Encoding: base64
+Content-ID: <tomato-1@example.org>
+Content-Disposition: inline; filename="tomato.png"
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAMElEQVR42mNkYPj/n4EIwMgwasCo
+AaMGjBowasCoAaMGjBowasCoAaMGjBowasCoAQDdEh/xoUGSGgAAAABJRU5ErkJggg==
+--rel-01--

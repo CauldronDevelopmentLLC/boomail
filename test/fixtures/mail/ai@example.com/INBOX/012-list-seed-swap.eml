@@ -1,0 +1,66 @@
+Return-Path: <garden-club-bounces+ai=example.com@lists.example.org>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=lists.example.org header.s=list1 header.b=Gc9eW2rT;
+	dkim=fail (body hash mismatch) header.d=fieldhouse.example header.s=fh;
+	spf=pass (mail.boomail.test: domain of garden-club-bounces+ai=example.com@lists.example.org designates 198.51.100.120 as permitted sender) smtp.mailfrom=garden-club-bounces+ai=example.com@lists.example.org;
+	dmarc=pass (policy=none) header.from=lists.example.org;
+	arc=pass ("lists.example.org:s=arc1:i=1")
+X-Rspamd-Score: -0.90
+X-Spamd-Result: default: False [-0.90 / 15.00];
+	ARC_ALLOW(-1.00)[lists.example.org:s=arc1:i=1];
+	MAILLIST(-0.20)[mailman];
+	R_DKIM_ALLOW(-0.20)[lists.example.org:s=list1];
+	R_DKIM_REJECT(1.00)[fieldhouse.example:s=fh];
+	R_SPF_ALLOW(-0.20)[+ip4:198.51.100.120];
+	MIME_GOOD(-0.10)[multipart/alternative,text/plain];
+	HAS_LIST_UNSUB(-0.01)[];
+	REPLYTO_DOM_NEQ_FROM_DOM(0.00)[]
+Received: from mail.lists.example.org (mail.lists.example.org [198.51.100.120])
+	by mail.boomail.test (Postfix) with ESMTPS id 7C1B3
+	for <ai@example.com>; Mon, 23 Nov 2026 07:45:11 +0000 (UTC)
+ARC-Seal: i=1; a=rsa-sha256; d=lists.example.org; s=arc1; cv=none; b=QXJjU2VhbA
+ARC-Authentication-Results: i=1; lists.example.org;
+	dkim=pass header.d=fieldhouse.example;
+	spf=pass smtp.mailfrom=rosa@fieldhouse.example;
+	dmarc=pass header.from=fieldhouse.example
+Received: from mail.fieldhouse.example (mail.fieldhouse.example [192.0.2.140])
+	by mail.lists.example.org (Postfix) with ESMTPS id 3D2C1
+	for <garden-club@lists.example.org>; Mon, 23 Nov 2026 07:45:02 +0000
+From: Rosa Field via garden-club <garden-club@lists.example.org>
+Reply-To: Rosa Field <rosa@fieldhouse.example>
+Sender: garden-club <garden-club-bounces@lists.example.org>
+To: garden-club@lists.example.org
+Subject: Re: [garden-club] Seed swap on Saturday
+Date: Mon, 23 Nov 2026 07:45:00 +0000
+Message-ID: <seed-3@fieldhouse.example>
+In-Reply-To: <seed-2@ortega.example>
+References: <seed-1@fieldhouse.example> <seed-2@ortega.example>
+List-Id: Riverside garden club <garden-club.lists.example.org>
+List-Post: <mailto:garden-club@lists.example.org>
+List-Unsubscribe: <https://lists.example.org/mailman/options/garden-club>, <mailto:garden-club-request@lists.example.org?subject=unsubscribe>
+List-Archive: <https://lists.example.org/pipermail/garden-club/>
+Precedence: list
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-ai-12"
+
+--alt-ai-12
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Last call: the seed swap is this Saturday, 28 November, 10:00 at the
+community hall. Bill brings the tomato seeds. Bring envelopes and labels.
+
+Rosa
+
+_______________________________________________
+garden-club mailing list
+https://lists.example.org/mailman/listinfo/garden-club
+--alt-ai-12
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<p>Last call: the seed swap is this <b>Saturday, 28 November, 10:00</b> at the community hall. Bill brings the tomato seeds. Bring envelopes and labels.</p>
+<p>Rosa</p>
+<hr><p>garden-club mailing list<br><a href="https://lists.example.org/mailman/listinfo/garden-club">lists.example.org/mailman/listinfo/garden-club</a></p>
+--alt-ai-12--

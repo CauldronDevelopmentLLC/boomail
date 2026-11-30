@@ -1,0 +1,44 @@
+Return-Path: <bounce+5521@mail.larkspur.example>
+Delivered-To: shop@ai.example.com
+X-Original-To: shop@ai.example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=larkspur.example header.s=mta1 header.b=Lx0aZ4mN;
+	spf=pass (mail.boomail.test: domain of bounce+5521@mail.larkspur.example designates 198.51.100.90 as permitted sender) smtp.mailfrom=bounce+5521@mail.larkspur.example;
+	dmarc=pass (policy=reject) header.from=larkspur.example
+X-Rspamd-Score: 0.30
+X-Spamd-Result: default: False [0.30 / 15.00];
+	DMARC_POLICY_ALLOW(-0.50)[larkspur.example,reject];
+	R_DKIM_ALLOW(-0.20)[larkspur.example:s=mta1];
+	R_SPF_ALLOW(-0.20)[+ip4:198.51.100.90];
+	MIME_HTML_ONLY(0.20)[];
+	HAS_LIST_UNSUB(-0.01)[];
+	R_PARTS_DIFFER(0.00)[];
+	ZERO_FONT(1.00)[]
+Received: from mta1.mail.larkspur.example (mta1.mail.larkspur.example [198.51.100.90])
+	by mail.boomail.test (Postfix) with ESMTPS id 7C1AB
+	for <shop@ai.example.com>; Sun, 22 Nov 2026 21:00:06 +0000 (UTC)
+From: Larkspur Outfitters <orders@larkspur.example>
+To: shop@ai.example.com
+Subject: Your order 5521 has shipped
+Date: Sun, 22 Nov 2026 16:00:00 -0500
+Message-ID: <ship-5521@larkspur.example>
+List-Unsubscribe: <https://larkspur.example/u/5521>
+Auto-Submitted: auto-generated
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html><head><style>.pre{display:none}</style></head><body>
+<div style="display:none;max-height:0;overflow:hidden">Your rain shell is on its way. Save 15% on your next order.</div>
+<h2>Good news: order 5521 has shipped</h2>
+<p>Items:</p>
+<ul>
+<li>Rain shell, size M, olive: 129.00 USD</li>
+<li>Merino socks, 2 pairs: 34.00 USD</li>
+</ul>
+<p>Carrier: Parcelway. Expected delivery: Wednesday, 25 November.</p>
+<p><a href="https://track.parcelway.example/t/PW88213374">Track your parcel</a> or <a href="https://larkspur.example/account/orders/5521">view your order</a>.</p>
+<p class="pre">Questions? Reply to this mail.</p>
+<p style="font-size:0px;color:#ffffff">ref 5521 cid 88213374 seg spring-promo</p>
+<img src="https://larkspur.example/o/5521.gif" width="1" height="1" alt="">
+</body></html>

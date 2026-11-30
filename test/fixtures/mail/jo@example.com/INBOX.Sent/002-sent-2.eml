@@ -1,0 +1,13 @@
+From: Joe <quotes@jo.example.com>
+To: Acme Quotes <sales@acme.example>
+Subject: Re: Your quote #5521
+Date: Tue, 13 Oct 2026 15:00:00 +0000
+Message-ID: <sent-2@jo.example.com>
+In-Reply-To: <q5521@acme.example>
+References: <q5521@acme.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thanks. Please send 12.
+

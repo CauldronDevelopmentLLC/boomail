@@ -1,0 +1,47 @@
+From: Carol <carol@example.com>
+To: test@example.com, "Group" : dave@example.com, erin@example.com;
+Cc: broken address without at sign
+Subject: Nested parts
+Date: Sat, 07 Nov 2026 11:00:00 +0000
+Message-ID: <nested-1@boomail.test>
+References: <a@boomail.test> <b@boomail.test>
+In-Reply-To: <b@boomail.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer"
+
+This is a preamble.
+--outer
+Content-Type: multipart/alternative; boundary="inner"
+
+--inner
+Content-Type: text/plain; charset=utf-8
+
+Body text.
+--inner
+Content-Type: text/html; charset=utf-8
+
+<p>Body <i>HTML</i>.</p>
+--inner--
+--outer
+Content-Type: message/rfc822; name="forwarded.eml"
+Content-Disposition: attachment; filename="forwarded.eml"
+
+From: Someone <someone@example.com>
+To: carol@example.com
+Subject: Forwarded inside
+Content-Type: text/plain
+
+Inner message.
+--outer
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename*=UTF-8''r%C3%A9sum%C3%A9%20final.txt
+Content-Transfer-Encoding: base64
+
+csOpc3Vtw6k=
+--outer
+Content-Type: text/html; name="evil.html"
+Content-Disposition: attachment; filename="evil.html"
+
+<script>alert(1)</script>
+--outer--
+This is an epilogue.

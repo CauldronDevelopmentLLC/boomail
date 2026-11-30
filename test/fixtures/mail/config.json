@@ -1,0 +1,29 @@
+{
+  "refusedDomains": ["refused.example"],
+  "users": {
+    "test@example.com": {
+      "password": "test",
+      "owns": ["test@example.com"],
+      "folders": ["INBOX", "INBOX.Drafts", "INBOX.Sent", "INBOX.Trash"]
+    },
+    "ann@example.com": {
+      "password": "ann",
+      "owns": ["ann@example.com", "ann.other@example.com"],
+      "folders": ["INBOX", "Drafts", "Sent", "Trash", "Archive", "Old"],
+      "unsubscribed": ["Old"]
+    },
+    "jo@example.com": {
+      "password": "boo",
+      "owns": ["jo@example.com", "joe@example.com", "*@jo.example.com"],
+      "folders": ["INBOX", "INBOX.Drafts", "INBOX.Sent", "INBOX.Trash", "Spam", "Lists", "Lists.FSB", "Lists.IEEE", "Projects", "Biz"],
+      "noSelect": ["Lists"],
+      "activeScript": "boomail"
+    },
+    "ai@example.com": {
+      "password": "ai",
+      "owns": ["ai@example.com", "*@ai.example.com"],
+      "folders": ["INBOX", "INBOX.Drafts", "INBOX.Sent", "INBOX.Trash", "Spam", "Receipts", "Lists", "Projects"],
+      "uidValidity": 1762000001
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "answer-with-citation",
+  "doc": "The user asks what Northwind billed. The model searches, reads one message and answers with a citation.",
+  "calls": [
+    {
+      "expect": {
+        "lastRole": "user",
+        "contains": [
+          "Northwind"
+        ],
+        "tools": true
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "search",
+          "args": {
+            "folder": "INBOX",
+            "text": "Northwind",
+            "where": "from",
+            "countOnly": false
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 30,
+          "cost": 0.000255
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "lastRole": "tool",
+        "toolResult": "search"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "read_message",
+          "args": {
+            "ref": "{{ref:INBOX:1}}"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2900,
+          "completionTokens": 25,
+          "cost": 0.000303
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "lastRole": "tool",
+        "toolResult": "read_message"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Northwind billed you **80.00 EUR** for invoice 2026-117, "
+        },
+        {
+          "type": "text",
+          "text": "due on 2026-12-01 [[{{ref:INBOX:1}}]].\n\n- Invoice 2026-118 from Northwind Supplies is separate [[{{ref:INBOX:6}}]]."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 3300,
+          "completionTokens": 40,
+          "cost": 0.00035
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

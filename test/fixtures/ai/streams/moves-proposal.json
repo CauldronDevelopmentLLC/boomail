@@ -1,0 +1,193 @@
+{
+  "name": "moves-proposal",
+  "doc": "Recorded from the fake provider script suggest-moves (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c3",
+    "text": "Where should these invoices go?",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2400,
+        "completionTokens": 10,
+        "cost": 0.000245
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2400,
+        "limit": 1000000,
+        "percent": 0.24
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2700,
+        "completionTokens": 20,
+        "cost": 0.00028
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2700,
+        "limit": 1000000,
+        "percent": 0.27
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "search",
+        "status": "running",
+        "summary": "Searching INBOX for invoice"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "search",
+        "status": "done",
+        "summary": "Searched INBOX: 2 matches"
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 3000,
+        "completionTokens": 60,
+        "cost": 0.00033
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 3000,
+        "limit": 1000000,
+        "percent": 0.3
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_3",
+        "name": "propose_moves",
+        "status": "running",
+        "summary": "Suggesting 2 moves"
+      }
+    },
+    {
+      "event": "proposal",
+      "data": {
+        "proposal": {
+          "kind": "moves",
+          "id": "p2",
+          "moves": [
+            {
+              "ref": "INBOX/1762000001/1",
+              "folder": "INBOX",
+              "uid": 1,
+              "uidValidity": 1762000001,
+              "subject": "Invoice 2026-117",
+              "from": "Northwind Billing <billing@northwind.example>",
+              "date": "2026-11-16T09:00:00.000Z",
+              "target": "Receipts",
+              "reason": "Invoice from Northwind"
+            },
+            {
+              "ref": "INBOX/1762000001/6",
+              "folder": "INBOX",
+              "uid": 6,
+              "uidValidity": 1762000001,
+              "subject": "Invoice 2026-118",
+              "from": "Northwind Supplies <billing@northwind-supplies.example>",
+              "date": "2026-11-21T14:00:00.000Z",
+              "target": "Receipts",
+              "reason": "Invoice from Northwind Supplies"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_3",
+        "name": "propose_moves",
+        "status": "done",
+        "summary": "Suggested 2 moves"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "I suggested moving 2 invoices to Receipts."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 3200,
+        "completionTokens": 15,
+        "cost": 0.0003275
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 3200,
+        "limit": 1000000,
+        "percent": 0.32
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 11300,
+        "completionTokens": 105,
+        "cost": 0.0011825,
+        "toolCalls": 3,
+        "refs": [
+          "INBOX/1762000001/1",
+          "INBOX/1762000001/6"
+        ]
+      }
+    }
+  ]
+}

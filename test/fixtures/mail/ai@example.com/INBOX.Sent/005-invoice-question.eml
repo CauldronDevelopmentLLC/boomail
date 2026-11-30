@@ -1,0 +1,22 @@
+From: Avery Ingram <ai@example.com>
+To: Northwind Billing <billing@northwind.example>
+Subject: Re: Invoice 2026-117
+Date: Tue, 17 Nov 2026 11:00:00 -0500
+Message-ID: <inv-117-re@example.com>
+In-Reply-To: <inv-117@northwind.example>
+References: <inv-117@northwind.example>
+User-Agent: BooMail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+could you send invoice 2026-117 as a PDF as well? Our accounting needs
+it for the records. I will pay by 2026-12-01.
+
+Thanks,
+Avery Ingram
+
+On Mon, 16 Nov 2026 09:00 +0000, Northwind Billing wrote:
+> your invoice 2026-117 over 80.00 EUR is due on 2026-12-01.

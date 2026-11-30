@@ -1,0 +1,36 @@
+From: Gadget Weekly <news@gadgets.example.net>
+To: Jo Example <jo@example.com>
+Subject: This week: tiny servers and big batteries
+Date: Sat, 03 Oct 2026 06:30:00 +0000
+Message-ID: <gw-1042@gadgets.example.net>
+List-Unsubscribe: <https://gadgets.example.net/unsub?u=42>, <mailto:unsub@gadgets.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="gw-alt-1042"
+
+--gw-alt-1042
+Content-Type: text/plain; charset=utf-8
+
+Tiny servers
+
+A full home server now fits in a matchbox. We tested five of them.
+
+Read more: https://gadgets.example.net/read/1042
+
+--gw-alt-1042
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:sans-serif}</style></head><body>
+<table width=3D"600"><tr><td>
+<img src=3D"https://img.gadgets.example.net/header.png" alt=3D"Gadget Weekl=
+y" width=3D"600" height=3D"80">
+<h1>Tiny servers</h1>
+<p>A full home server now fits in a matchbox. We tested five of them.</p>
+<p><img src=3D"http://tracker.example.net/open.gif?id=3D42" width=3D"1" hei=
+ght=3D"1"></p>
+<p><a href=3D"https://gadgets.example.net/read/1042">Read more</a></p>
+<div style=3D"background:url(https://img.gadgets.example.net/bg.jpg)">Big b=
+atteries =E2=80=93 coming soon.</div>
+</td></tr></table></body></html>
+
+--gw-alt-1042--

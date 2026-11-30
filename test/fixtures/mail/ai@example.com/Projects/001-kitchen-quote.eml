@@ -1,0 +1,38 @@
+Return-Path: <maria@lopezbuild.example>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=lopezbuild.example header.s=sel1 header.b=Hq2v7RmC;
+	spf=pass (mail.boomail.test: domain of maria@lopezbuild.example designates 198.51.100.61 as permitted sender) smtp.mailfrom=maria@lopezbuild.example;
+	dmarc=pass (policy=quarantine) header.from=lopezbuild.example
+X-Rspamd-Score: -0.60
+X-Spamd-Result: default: False [-0.60 / 15.00];
+	DMARC_POLICY_ALLOW(-0.50)[lopezbuild.example,quarantine];
+	R_DKIM_ALLOW(-0.20)[lopezbuild.example:s=sel1];
+	R_SPF_ALLOW(-0.20)[+ip4:198.51.100.61];
+	MIME_GOOD(-0.10)[text/plain];
+	MID_RHS_MATCH_FROM(0.00)[]
+Received: from smtp.lopezbuild.example (smtp.lopezbuild.example [198.51.100.61])
+	by mail.boomail.test (Postfix) with ESMTPS id 7B0F3
+	for <ai@example.com>; Thu, 12 Nov 2026 18:30:08 +0000 (UTC)
+From: Maria Lopez <maria@lopezbuild.example>
+To: Avery Ingram <ai@example.com>
+Subject: Re: Kitchen renovation quote
+Date: Thu, 12 Nov 2026 10:30:00 -0800
+Message-ID: <kitchen-2@lopezbuild.example>
+In-Reply-To: <kitchen-1@example.com>
+References: <kitchen-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hello Avery,
+
+thanks for asking. Total for the kitchen as described: 15,900.00 USD,
+maple cabinets and laminate countertops. Quote attached in the next mail
+if you want it as a document. We have slots from mid January.
+
+Best regards,
+Maria Lopez
+
+-- 
+Maria Lopez | Lopez Build | +1 555 0142

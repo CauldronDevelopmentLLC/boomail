@@ -1,0 +1,28 @@
+{
+  "name": "title",
+  "doc": "The compact model names a chat after its first answer (one call, no tools).",
+  "calls": [
+    {
+      "expect": {
+        "model": "meta/muse-ember",
+        "tools": false
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Northwind invoices due"
+        },
+        {
+          "type": "usage",
+          "promptTokens": 400,
+          "completionTokens": 6,
+          "cost": 0.00004
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# /etc/postfix/boomail-sender-self.regexp (root:root, 0644)
+# Used by smtpd_sender_login_maps on the boomail submission service.
+# Every address is owned by the login with the same name, so a user can
+# always send as their own address. Aliases come from valias.txt.
+/^(.+@.+)$/	${1}

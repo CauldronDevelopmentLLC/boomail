@@ -1,0 +1,57 @@
+{
+  "name": "memory-update",
+  "doc": "The user says \"Remember that I sign off with Cheers\". The model appends to the user memory.",
+  "calls": [
+    {
+      "expect": {
+        "contains": [
+          "Cheers"
+        ]
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "memory_write",
+          "args": {
+            "scope": "user",
+            "op": "append",
+            "section": "Writing style",
+            "text": "Signs off with \"Cheers\"."
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2300,
+          "completionTokens": 30,
+          "cost": 0.000245
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "memory_write"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Noted. I will sign off with \"Cheers\"."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 12,
+          "cost": 0.000246
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

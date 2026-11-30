@@ -1,0 +1,31 @@
+{
+  "id": "dark",
+  "name": "Dark",
+  "base": "dark",
+  "source": "boomail",
+  "colors": {
+    "titleBar": "#171f28",
+    "error": "#f97066",
+    "folderPane": "#10151b",
+    "background": "#141b23",
+    "listHeader": "#1c2530",
+    "folderText": "#e2e8ee",
+    "link": "#52b8c6",
+    "text": "#e2e8ee",
+    "accent": "#52b8c6",
+    "specialFolder": "#7fd0db",
+    "altRow": "#18202a",
+    "quote1": "#eb9a45",
+    "quote2": "#f2899a",
+    "noSelectFolder": "#98a4b0",
+    "surface": "#1b232d",
+    "border": "#2b3541",
+    "muted": "#98a4b0",
+    "focus": "#52b8c6",
+    "onAccent": "#10151b",
+    "onTitleBar": "#e2e8ee",
+    "danger": "#e5484d",
+    "success": "#4dbd70",
+    "shadow": "#00000066"
+  }
+}

@@ -1,0 +1,19 @@
+From: Accountant <cpa@example.com>
+To: Jo Example <jo@example.com>
+Subject: Q3 numbers
+Date: Thu, 08 Oct 2026 15:00:00 +0000
+Message-ID: <biz-1@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-07"
+
+--mix-07
+Content-Type: text/plain; charset=utf-8
+
+Q3 sheet attached.
+--mix-07
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet; name="q3.xlsx"
+Content-Disposition: attachment; filename="q3.xlsx"
+Content-Transfer-Encoding: base64
+
+bm90IHJlYWxseSBhIHNwcmVhZHNoZWV0LCBqdXN0IHRlc3QgYnl0ZXMK
+--mix-07--

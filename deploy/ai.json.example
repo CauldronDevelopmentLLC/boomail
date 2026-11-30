@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "provider": "openrouter",
+  "models": [
+    { "id": "meta/muse-ember", "label": "Fast", "default": true },
+    { "id": "openai/gpt-6.2-sol", "label": "Balanced", "default": false },
+    { "id": "anthropic/claude-opus-5.5", "label": "Best", "default": false }
+  ],
+  "efforts": ["low", "medium", "high"],
+  "pauseAfterToolCalls": 50,
+  "autoCompactAt": 0.8,
+  "compactModel": "meta/muse-ember",
+  "dataCollection": "deny",
+  "authservId": ""
+}

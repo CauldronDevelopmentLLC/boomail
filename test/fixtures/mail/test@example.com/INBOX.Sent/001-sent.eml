@@ -1,0 +1,11 @@
+From: test@example.com
+To: Ann Example <ann@example.com>
+Subject: Thanks
+Date: Wed, 21 Oct 2026 11:00:00 +0000
+Message-ID: <thanks@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thanks, Ann.
+

@@ -1,0 +1,45 @@
+Return-Path: <bounce+5521@mail.larkspur.example>
+Delivered-To: shop@ai.example.com
+X-Original-To: shop@ai.example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=larkspur.example header.s=mta1 header.b=Pq8rS9tU;
+	spf=pass (mail.boomail.test: domain of bounce+5521@mail.larkspur.example designates 198.51.100.90 as permitted sender) smtp.mailfrom=bounce+5521@mail.larkspur.example;
+	dmarc=pass (policy=reject) header.from=larkspur.example
+X-Rspamd-Score: -0.70
+X-Spamd-Result: default: False [-0.70 / 15.00];
+	DMARC_POLICY_ALLOW(-0.50)[larkspur.example,reject];
+	R_DKIM_ALLOW(-0.20)[larkspur.example:s=mta1];
+	R_SPF_ALLOW(-0.20)[+ip4:198.51.100.90];
+	MIME_GOOD(-0.10)[multipart/alternative,text/plain];
+	HAS_LIST_UNSUB(-0.01)[]
+Received: from mta1.mail.larkspur.example (mta1.mail.larkspur.example [198.51.100.90])
+	by mail.boomail.test (Postfix) with ESMTPS id 7B5E0
+	for <shop@ai.example.com>; Tue, 17 Nov 2026 23:41:03 +0000 (UTC)
+From: Larkspur Outfitters <orders@larkspur.example>
+To: shop@ai.example.com
+Subject: Order 5521 confirmed
+Date: Tue, 17 Nov 2026 18:41:00 -0500
+Message-ID: <order-5521@larkspur.example>
+List-Unsubscribe: <https://larkspur.example/u/5521>
+Auto-Submitted: auto-generated
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-ai-r1"
+
+--alt-ai-r1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Thanks for your order 5521.
+
+Rain shell, size M, olive: 129.00 USD
+Merino socks, 2 pairs: 34.00 USD
+Shipping: free
+Total: 163.00 USD, paid by card ending 4417.
+--alt-ai-r1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<p>Thanks for your order <b>5521</b>.</p>
+<table><tr><td>Rain shell, size M, olive</td><td>129.00 USD</td></tr><tr><td>Merino socks, 2 pairs</td><td>34.00 USD</td></tr><tr><td>Shipping</td><td>free</td></tr><tr><td><b>Total</b></td><td><b>163.00 USD</b></td></tr></table>
+<p>Paid by card ending 4417.</p>
+--alt-ai-r1--

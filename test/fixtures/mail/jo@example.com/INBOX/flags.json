@@ -1,0 +1,24 @@
+{
+  "001-plain.eml": [
+    "seen"
+  ],
+  "003-html-cid.eml": [
+    "seen"
+  ],
+  "005-thread-1.eml": [
+    "seen",
+    "answered"
+  ],
+  "006-thread-3.eml": [
+    "seen"
+  ],
+  "010-iso-8859-2.eml": [
+    "seen"
+  ],
+  "013-high-priority.eml": [
+    "flagged"
+  ],
+  "015-wildcard-to-2.eml": [
+    "seen"
+  ]
+}

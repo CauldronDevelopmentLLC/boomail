@@ -1,0 +1,31 @@
+{
+  "id": "light",
+  "name": "Light",
+  "base": "light",
+  "source": "boomail",
+  "colors": {
+    "titleBar": "#edf1f4",
+    "error": "#b42318",
+    "folderPane": "#f5f7f9",
+    "background": "#ffffff",
+    "listHeader": "#edf1f4",
+    "folderText": "#17202a",
+    "link": "#0b5f6b",
+    "text": "#17202a",
+    "accent": "#0d6b79",
+    "specialFolder": "#0b5a66",
+    "altRow": "#f6f8fa",
+    "quote1": "#8a3a12",
+    "quote2": "#a3122b",
+    "noSelectFolder": "#596574",
+    "surface": "#ffffff",
+    "border": "#d8dee6",
+    "muted": "#596574",
+    "focus": "#0d6b79",
+    "onAccent": "#ffffff",
+    "onTitleBar": "#17202a",
+    "danger": "#b42318",
+    "success": "#2c7a45",
+    "shadow": "#17202a26"
+  }
+}

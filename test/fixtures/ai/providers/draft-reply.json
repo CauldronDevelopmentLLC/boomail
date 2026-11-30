@@ -1,0 +1,85 @@
+{
+  "name": "draft-reply",
+  "doc": "The user asks for a reply to the open message. The model reads the thread and proposes a draft.",
+  "calls": [
+    {
+      "expect": {
+        "lastRole": "user"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "read_thread",
+          "args": {
+            "ref": "{{ref:INBOX:1}}"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2500,
+          "completionTokens": 20,
+          "cost": 0.00026
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "read_thread"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "propose_draft",
+          "args": {
+            "mode": "reply",
+            "ref": "{{ref:INBOX:1}}",
+            "from": "ai@example.com",
+            "to": [
+              "billing@northwind.example"
+            ],
+            "cc": [],
+            "subject": "Re: Invoice 2026-117",
+            "body": "Hello,\n\nthanks, we will pay invoice 2026-117 by [date].\n\nBest regards"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 3100,
+          "completionTokens": 90,
+          "cost": 0.000355
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "propose_draft"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "I suggested a short reply. Check the date before you send it."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 3300,
+          "completionTokens": 20,
+          "cost": 0.00034
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

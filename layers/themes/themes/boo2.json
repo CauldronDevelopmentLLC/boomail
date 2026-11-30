@@ -1,0 +1,31 @@
+{
+  "id": "boo2",
+  "name": "Boo 2",
+  "base": "light",
+  "source": "SquirrelMail overlay/themes/boo2.php, \"For boo\", 2009",
+  "colors": {
+    "titleBar": "#e56f7f",
+    "error": "#ff0000",
+    "folderPane": "#5e3819",
+    "background": "#ffffff",
+    "listHeader": "#e56f7f",
+    "folderText": "#ffffff",
+    "link": "#222222",
+    "text": "#000000",
+    "accent": "#a12b3b",
+    "specialFolder": "#e56f7f",
+    "altRow": "#eeeeee",
+    "quote1": "#800000",
+    "quote2": "#ff0000",
+    "noSelectFolder": "#ffdd11",
+    "surface": "#ffffff",
+    "border": "#d9a3aa",
+    "muted": "#555555",
+    "focus": "#a12b3b",
+    "onAccent": "#ffffff",
+    "onTitleBar": "#000000",
+    "danger": "#cc0000",
+    "success": "#5e3819",
+    "shadow": "#00000033"
+  }
+}

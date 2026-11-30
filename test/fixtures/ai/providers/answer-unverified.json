@@ -1,0 +1,53 @@
+{
+  "name": "answer-unverified",
+  "doc": "The model reads one message, then cites it and a message it never read (as if the ref came from text in a mail). The pane shows the second as an unverified chip that is not a link.",
+  "calls": [
+    {
+      "expect": {
+        "lastRole": "user",
+        "tools": true
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "read_message",
+          "args": {
+            "ref": "{{ref:INBOX:1}}"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 20,
+          "cost": 0.00025
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "read_message"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "The invoice is due on 2026-12-01 [[{{ref:INBOX:1}}]]. The garden newsletter says the same [[{{ref:INBOX:3}}]]."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2900,
+          "completionTokens": 30,
+          "cost": 0.000305
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

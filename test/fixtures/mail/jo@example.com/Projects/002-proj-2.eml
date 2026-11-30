@@ -1,0 +1,19 @@
+From: Jo Example <jo@example.com>
+To: Sid Example <sid@example.com>
+Subject: CAMotics release notes
+Date: Sun, 11 Oct 2026 16:00:00 +0000
+Message-ID: <proj-2@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-06"
+
+--mix-06
+Content-Type: text/plain; charset=utf-8
+
+Notes attached.
+--mix-06
+Content-Type: text/markdown; charset=utf-8; name="NOTES.md"
+Content-Disposition: attachment; filename="NOTES.md"
+
+# 1.3.0
+- Faster simulation
+--mix-06--

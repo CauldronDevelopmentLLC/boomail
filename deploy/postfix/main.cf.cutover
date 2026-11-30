@@ -1,0 +1,5 @@
+# Cutover only. Not active until you run the command in RUNBOOK.md (cutover step 6):
+#   postconf -e 'virtual_transport = lmtp:unix:private/dovecot-lmtp'
+# Postfix then hands virtual mail to Dovecot LMTP, so Sieve runs at delivery.
+# Rollback (one line): postconf -X virtual_transport && postfix reload
+virtual_transport = lmtp:unix:private/dovecot-lmtp

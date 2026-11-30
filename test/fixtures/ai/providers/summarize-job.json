@@ -1,0 +1,79 @@
+{
+  "name": "summarize-job",
+  "doc": "The user asks for a summary of the whole INBOX. The model plans a job and waits for the user to start it.",
+  "calls": [
+    {
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "search",
+          "args": {
+            "folder": "INBOX",
+            "countOnly": true
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 15,
+          "cost": 0.0002475
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "search"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "summarize_job",
+          "args": {
+            "scope": "folder",
+            "filter": {
+              "folder": "INBOX"
+            },
+            "detail": "brief"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2600,
+          "completionTokens": 25,
+          "cost": 0.0002725
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "summarize_job"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "That is 13 messages. Start the job in the card when you are ready."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2800,
+          "completionTokens": 20,
+          "cost": 0.00029
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

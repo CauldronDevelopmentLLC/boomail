@@ -1,0 +1,6 @@
+# /etc/boomail/safe-senders.txt: senders whose mail skips the Spam folder for
+# every user, unless rspamd finds a DMARC failure (a forged From).
+# One per line: an address (ann@example.com) or a domain (@example.org or
+# example.org). A domain covers that domain only, not its subdomains.
+# "#" starts a comment. After a change, run:
+#   /opt/boomail/current/deploy/stage.sh safe-senders

@@ -1,0 +1,12 @@
+{
+  "name": "errors",
+  "doc": "The provider refuses: out of credit. The turn ends with an error event AI_CREDIT.",
+  "calls": [
+    {
+      "error": {
+        "code": "AI_CREDIT",
+        "message": "Out of OpenRouter credit."
+      }
+    }
+  ]
+}

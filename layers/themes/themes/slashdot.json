@@ -1,0 +1,31 @@
+{
+  "id": "slashdot",
+  "name": "Slashdot",
+  "base": "light",
+  "source": "SquirrelMail themes/slashdot_theme.php, Luke Ehresman, 2000",
+  "colors": {
+    "titleBar": "#dcdcdc",
+    "error": "#cc0000",
+    "folderPane": "#006668",
+    "background": "#ffffff",
+    "listHeader": "#bababa",
+    "folderText": "#000000",
+    "link": "#004949",
+    "text": "#000000",
+    "accent": "#666666",
+    "specialFolder": "#770000",
+    "altRow": "#eaeaea",
+    "quote1": "#800000",
+    "quote2": "#ff0000",
+    "noSelectFolder": "#ababab",
+    "surface": "#ffffff",
+    "border": "#bababa",
+    "muted": "#555555",
+    "focus": "#006668",
+    "onAccent": "#ffffff",
+    "onTitleBar": "#000000",
+    "danger": "#cc0000",
+    "success": "#006668",
+    "shadow": "#00000033"
+  }
+}

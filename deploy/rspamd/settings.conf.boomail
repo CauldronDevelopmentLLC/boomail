@@ -1,0 +1,34 @@
+# boomail: outbound mail is not spam-scored. Added to
+# /etc/rspamd/local.d/settings.conf by `stage.sh outbound`, between
+# "# boomail: begin" and "# boomail: end"; rspamd merges this file into its
+# settings section.
+#
+# Mail from a logged-in user (587, 465, boomail's 127.0.0.1:10587) and mail
+# from the server itself (loopback: SquirrelMail on port 25, the sendmail
+# command) runs only these rules: the boomail header From check and rspamd's
+# own DKIM and ARC signing. No spam score, so no "X-Spam: Yes" header and no
+# greylist. Inbound mail matches neither rule and is scored as before.
+boomail_outbound_user {
+  priority = high;
+  authenticated = yes;
+  apply {
+    symbols_enabled = ["BOOMAIL_FROM_NOT_OWNED", "DKIM_SIGNED", "ARC_SIGNED"];
+    actions {
+      "add header" = null;
+      greylist = null;
+      "rewrite subject" = null;
+    }
+  }
+}
+boomail_outbound_local {
+  priority = high;
+  ip = ["127.0.0.0/8", "::1"];
+  apply {
+    symbols_enabled = ["BOOMAIL_FROM_NOT_OWNED", "DKIM_SIGNED", "ARC_SIGNED"];
+    actions {
+      "add header" = null;
+      greylist = null;
+      "rewrite subject" = null;
+    }
+  }
+}

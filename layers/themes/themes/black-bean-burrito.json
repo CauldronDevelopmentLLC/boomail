@@ -1,0 +1,31 @@
+{
+  "id": "black-bean-burrito",
+  "name": "Black Bean Burrito",
+  "base": "dark",
+  "source": "SquirrelMail themes/black_bean_burrito_theme.php, Ray Black, 2000",
+  "colors": {
+    "titleBar": "#595959",
+    "error": "#ff7171",
+    "folderPane": "#000000",
+    "background": "#000000",
+    "listHeader": "#373700",
+    "folderText": "#d0d0d0",
+    "link": "#cfcfa0",
+    "text": "#d0d0d0",
+    "accent": "#292929",
+    "specialFolder": "#aaaa44",
+    "altRow": "#202020",
+    "quote1": "#ff7733",
+    "quote2": "#ff3377",
+    "noSelectFolder": "#414141",
+    "surface": "#202020",
+    "border": "#595959",
+    "muted": "#a0a0a0",
+    "focus": "#aaaa44",
+    "onAccent": "#d0d0d0",
+    "onTitleBar": "#ffffff",
+    "danger": "#8c1414",
+    "success": "#aaaa44",
+    "shadow": "#00000099"
+  }
+}

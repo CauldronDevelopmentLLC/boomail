@@ -1,0 +1,56 @@
+{
+  "name": "bad-args",
+  "doc": "The model sends broken JSON and an unknown tool. The loop returns errors to the model as tool results; the next call recovers.",
+  "calls": [
+    {
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "read_message",
+          "arguments": "{\"ref\": \"INBOX/1/"
+        },
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "send_mail",
+          "arguments": "{}"
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 20,
+          "cost": 0.00025
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "lastRole": "tool",
+        "contains": [
+          "send_mail"
+        ]
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "I cannot send mail. I can suggest a draft instead."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2600,
+          "completionTokens": 15,
+          "cost": 0.0002675
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

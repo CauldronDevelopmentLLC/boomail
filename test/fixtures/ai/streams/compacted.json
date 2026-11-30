@@ -1,0 +1,80 @@
+{
+  "name": "compacted",
+  "doc": "autoCompact before a call that would pass 80%: a \"Compacted\" line, then the answer.",
+  "request": {
+    "chatId": "c9",
+    "text": "And the second invoice?",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "compacted",
+      "data": {
+        "before": 820000,
+        "after": 41000,
+        "saved": 779000,
+        "auto": true
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 40000,
+        "completionTokens": 60,
+        "cost": 0.00403
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 41000,
+        "limit": 1000000,
+        "percent": 4.1
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "Invoice 2026-118 is 120.00 EUR, due 2026-12-01 [[INBOX/1762000001/6]]."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 41500,
+        "completionTokens": 30,
+        "cost": 0.004165
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 41500,
+        "limit": 1000000,
+        "percent": 4.15
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 81500,
+        "completionTokens": 90,
+        "cost": 0.008195,
+        "toolCalls": 0,
+        "refs": [
+          "INBOX/1762000001/6"
+        ]
+      }
+    }
+  ]
+}

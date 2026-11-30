@@ -1,0 +1,17 @@
+From: Avery Ingram <shop@ai.example.com>
+To: Larkspur Outfitters <orders@larkspur.example>
+Subject: Order 5521: delivery address
+Date: Wed, 18 Nov 2026 19:20:00 -0500
+Message-ID: <order-5521-q@ai.example.com>
+User-Agent: BooMail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+please ship order 5521 to 12 Alder Street, unit 4B, not to the billing
+address.
+
+Thanks,
+Avery Ingram

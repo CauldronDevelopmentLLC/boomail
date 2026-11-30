@@ -1,0 +1,157 @@
+// Kit style helpers. Colors come only from theme tokens (shared/theme-tokens.js).
+// tint('accent', 12%) mixes a token with transparent (or with base).
+
+// Font stacks. styles/base.styl applies them to the whole app.
+$font-sans = system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif
+$font-mono = ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace
+
+tint(token, pct, base = 'transparent')
+  unquote('color-mix(in srgb, var(--bm-' + token + ') ' + pct + ', ' + base + ')')
+
+// Button states. One rule set for every button-like control in every theme
+// (BmButton, menu and file-drop buttons, tabs, the combobox toggle).
+// Hover, press and selection tint toward the focus token, which every theme
+// keeps at 3:1 or more on surface, so they show even when the accent is
+// close to the surface (Dompie, Black Bean Burrito). Buttons have no
+// colored variants: primary, danger and ghost look like every other button.
+// Disabled uses muted tokens, never opacity.
+$hover-pct = 12%
+$active-pct = 28%
+$selected-pct = 20%
+
+// Selected or aria-pressed rest background (pressed toggles, selected tabs,
+// rows and menu items).
+selected-bg(base = 'var(--bm-surface)')
+  tint('focus', $selected-pct, base)
+
+control-states(bg, fg, border, rest = null)
+  background unquote(rest == null ? bg : rest)
+  color unquote(fg)
+  border-color unquote(border)
+  &:hover:not(:disabled)
+    background tint('focus', $hover-pct, bg)
+  &:active:not(:disabled)
+    background tint('focus', $active-pct, bg)
+  &:focus-visible
+    focus-ring()
+  &:disabled
+    control-disabled()
+
+// Disabled: grayed out the same way in every theme, pressed or not. The text
+// and icon fade halfway into the surface, so it reads as off on light and
+// dark grounds alike.
+control-disabled()
+  background unquote('color-mix(in srgb, var(--bm-muted) 12%, var(--bm-surface))')
+  color unquote('color-mix(in srgb, var(--bm-muted) 55%, var(--bm-surface))')
+  border-color unquote('color-mix(in srgb, var(--bm-muted) 30%, var(--bm-surface))')
+  cursor not-allowed
+
+// aria-pressed="true".
+control-pressed()
+  $sel = 'color-mix(in srgb, var(--bm-focus) 20%, var(--bm-surface))'
+  background unquote($sel)
+  color var(--bm-text)
+  border-color var(--bm-focus)
+  &:hover:not(:disabled)
+    background tint('focus', $hover-pct, $sel)
+  &:active:not(:disabled)
+    background tint('focus', $active-pct, $sel)
+  &:disabled
+    control-disabled()
+
+// Focus rings show only on :focus-visible (keyboard), never after a click.
+// focus-ring() draws the ring inside the control, so a container that hides
+// overflow (table cells, list rows, toolbars, panes) never clips it. The
+// inner surface line keeps it visible on accent and danger backgrounds.
+// focus-ring-outside() is only for the small native checkbox.
+focus-ring()
+  outline 2px solid var(--bm-focus)
+  outline-offset -2px
+  box-shadow inset 0 0 0 3px var(--bm-surface)
+
+focus-ring-outside()
+  outline 2px solid var(--bm-focus)
+  outline-offset 2px
+
+sr-only()
+  position absolute
+  width 1px
+  height 1px
+  padding 0
+  margin -1px
+  overflow hidden
+  clip rect(0, 0, 0, 0)
+  white-space nowrap
+  border 0
+
+// One outer height per size for every single-line control: buttons (with
+// or without a label), menu buttons, inputs, selects, the combobox and the
+// checkbox row. Border-box, so borders and padding never change it.
+$control-h = 2rem
+$control-h-sm = 1.75rem
+
+control-height(size = 'md')
+  box-sizing border-box
+  height size == 'sm' ? $control-h-sm : $control-h
+  line-height 1.2
+
+// Phones: the same width as core's NARROW_QUERY (stores/sidebar.js).
+$phone-max = 699.98px
+
+// The one button look. BmButton (every variant and size, also as a link
+// with to), BmMenuButton's trigger and BmTabs tabs use it: the same box,
+// border, font and states in every theme. A pressed toggle, the active
+// route of a link button and the selected tab rest on control-pressed().
+button-look()
+  position relative
+  display inline-flex
+  align-items center
+  justify-content center
+  gap 0.4rem
+  control-height()
+  margin 0
+  padding 0 0.75rem
+  border 1px solid
+  border-radius 3px
+  font inherit
+  font-size 1rem
+  font-weight 400
+  white-space nowrap
+  text-decoration none
+  cursor pointer
+  control-states('var(--bm-surface)', 'var(--bm-text)', 'var(--bm-border)')
+
+// Shared look of text fields (input, textarea, select, combobox box).
+field-box()
+  box-sizing border-box
+  width 100%
+  min-height $control-h
+  padding 0.3rem 0.5rem
+  border 1px solid var(--bm-border)
+  border-radius 3px
+  background var(--bm-surface)
+  color var(--bm-text)
+  font inherit
+
+// Compact field (size sm): 28 px tall.
+field-box-sm()
+  min-height $control-h-sm
+  padding 0.15rem 0.4rem
+  font-size 0.9em
+
+field-parts()
+  .bm-field__label
+    display block
+    margin-bottom 0.25rem
+    color var(--bm-text)
+    font-weight 600
+  .bm-field__label--hidden
+    sr-only()
+  .bm-field__hint
+    margin 0.25rem 0 0
+    color var(--bm-muted)
+    font-size 0.85em
+  .bm-field__error
+    margin 0.25rem 0 0
+    color var(--bm-error)
+    font-size 0.85em

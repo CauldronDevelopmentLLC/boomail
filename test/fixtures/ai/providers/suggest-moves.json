@@ -1,0 +1,110 @@
+{
+  "name": "suggest-moves",
+  "doc": "The user asks where to file the invoices. The model lists folders, searches and proposes moves.",
+  "calls": [
+    {
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "list_folders",
+          "args": {}
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 10,
+          "cost": 0.000245
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "list_folders"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "search",
+          "args": {
+            "folder": "INBOX",
+            "text": "invoice",
+            "where": "subject"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2700,
+          "completionTokens": 20,
+          "cost": 0.00028
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "search"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_3",
+          "name": "propose_moves",
+          "args": {
+            "moves": [
+              {
+                "ref": "{{ref:INBOX:1}}",
+                "target": "Receipts",
+                "reason": "Invoice from Northwind"
+              },
+              {
+                "ref": "{{ref:INBOX:6}}",
+                "target": "Receipts",
+                "reason": "Invoice from Northwind Supplies"
+              }
+            ]
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 3000,
+          "completionTokens": 60,
+          "cost": 0.00033
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "propose_moves"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "I suggested moving 2 invoices to Receipts."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 3200,
+          "completionTokens": 15,
+          "cost": 0.0003275
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

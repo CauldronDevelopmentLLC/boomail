@@ -1,0 +1,96 @@
+{
+  "name": "memory-update",
+  "doc": "Recorded from the fake provider script memory-update (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c5",
+    "text": "Remember that I sign off with Cheers",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2300,
+        "completionTokens": 30,
+        "cost": 0.000245
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2300,
+        "limit": 1000000,
+        "percent": 0.23
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "memory_write",
+        "status": "running",
+        "summary": "Updating memory"
+      }
+    },
+    {
+      "event": "memory",
+      "data": {
+        "scope": "user",
+        "key": null,
+        "op": "append",
+        "section": "Writing style"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "memory_write",
+        "status": "done",
+        "summary": "Memory updated: Writing style"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "Noted. I will sign off with \"Cheers\"."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2400,
+        "completionTokens": 12,
+        "cost": 0.000246
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2400,
+        "limit": 1000000,
+        "percent": 0.24
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 4700,
+        "completionTokens": 42,
+        "cost": 0.000491,
+        "toolCalls": 1,
+        "refs": []
+      }
+    }
+  ]
+}

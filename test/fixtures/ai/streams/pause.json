@@ -1,0 +1,940 @@
+{
+  "name": "pause",
+  "doc": "Recorded from the fake provider script pause (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c6",
+    "text": "List my folders",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 5000,
+        "completionTokens": 400,
+        "cost": 0.0007
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 5000,
+        "limit": 1000000,
+        "percent": 0.5
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_3",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_3",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_4",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_4",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_5",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_5",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_6",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_6",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_7",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_7",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_8",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_8",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_9",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_9",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_10",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_10",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_11",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_11",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_12",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_12",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_13",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_13",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_14",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_14",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_15",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_15",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_16",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_16",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_17",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_17",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_18",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_18",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_19",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_19",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_20",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_20",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_21",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_21",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_22",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_22",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_23",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_23",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_24",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_24",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_25",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_25",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_26",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_26",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_27",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_27",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_28",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_28",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_29",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_29",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_30",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_30",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_31",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_31",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_32",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_32",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_33",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_33",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_34",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_34",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_35",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_35",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_36",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_36",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_37",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_37",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_38",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_38",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_39",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_39",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_40",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_40",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_41",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_41",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_42",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_42",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_43",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_43",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_44",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_44",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_45",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_45",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_46",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_46",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_47",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_47",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_48",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_48",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_49",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_49",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_50",
+        "name": "list_folders",
+        "status": "running",
+        "summary": "Listing folders"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_50",
+        "name": "list_folders",
+        "status": "done",
+        "summary": "Listed 8 folders"
+      }
+    },
+    {
+      "event": "pause",
+      "data": {
+        "toolCalls": 50
+      }
+    }
+  ]
+}

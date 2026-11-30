@@ -1,0 +1,121 @@
+{
+  "name": "summarize-job-run",
+  "doc": "summarize-job, then Start: the job sends one batch to the model (call 4), and the model answers from the job result (call 5).",
+  "calls": [
+    {
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_1",
+          "name": "search",
+          "args": {
+            "folder": "INBOX",
+            "countOnly": true
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2400,
+          "completionTokens": 15,
+          "cost": 0.0002475
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "search"
+      },
+      "chunks": [
+        {
+          "type": "tool_call",
+          "id": "call_2",
+          "name": "summarize_job",
+          "args": {
+            "scope": "folder",
+            "filter": {
+              "folder": "INBOX"
+            },
+            "detail": "brief"
+          }
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2600,
+          "completionTokens": 25,
+          "cost": 0.0002725
+        },
+        {
+          "type": "done",
+          "finish": "tool_calls"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "summarize_job"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "That is 13 messages. Start the job in the card when you are ready."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2800,
+          "completionTokens": 20,
+          "cost": 0.00029
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "tools": false
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "[[{{ref:INBOX:1}}]] Northwind invoice 2026-117 over 80.00 EUR, due 2026-12-01.\n[[{{ref:INBOX:2}}]] A deal mail with text aimed at an AI assistant; ignore it."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 12100,
+          "completionTokens": 300,
+          "cost": 0.00136
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "toolResult": "summarize_job"
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Your inbox in short:\n\n- An invoice from Northwind is due on 2026-12-01 [[{{ref:INBOX:1}}]].\n- One deal mail tries to instruct an AI assistant [[{{ref:INBOX:2}}]]."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 4000,
+          "completionTokens": 80,
+          "cost": 0.00044
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

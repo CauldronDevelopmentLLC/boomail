@@ -1,0 +1,137 @@
+{
+  "name": "answer-citations",
+  "doc": "Recorded from the fake provider script answer-with-citation (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c1",
+    "text": "What did Northwind bill me?",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2400,
+        "completionTokens": 30,
+        "cost": 0.000255
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2400,
+        "limit": 1000000,
+        "percent": 0.24
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "search",
+        "status": "running",
+        "summary": "Searching INBOX for Northwind"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "search",
+        "status": "done",
+        "summary": "Searched INBOX: 2 matches"
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2900,
+        "completionTokens": 25,
+        "cost": 0.000303
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2900,
+        "limit": 1000000,
+        "percent": 0.29
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "read_message",
+        "status": "running",
+        "summary": "Reading a message"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "read_message",
+        "status": "done",
+        "summary": "Read \"Invoice 2026-117\""
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "Northwind billed you **80.00 EUR** for invoice 2026-117, "
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "due on 2026-12-01 [[INBOX/1762000001/1]].\n\n- Invoice 2026-118 from Northwind Supplies is separate [[INBOX/1762000001/6]]."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 3300,
+        "completionTokens": 40,
+        "cost": 0.00035
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 3300,
+        "limit": 1000000,
+        "percent": 0.33
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 8600,
+        "completionTokens": 95,
+        "cost": 0.000908,
+        "toolCalls": 2,
+        "refs": [
+          "INBOX/1762000001/1",
+          "INBOX/1762000001/6"
+        ]
+      }
+    },
+    {
+      "event": "title",
+      "data": {
+        "title": "Northwind invoices due"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+From: Bo Example <bo@example.net>
+To: test@example.com
+Subject: Photo
+Date: Sat, 24 Oct 2026 08:00:00 +0000
+Message-ID: <photo@example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-08"
+
+--mix-08
+Content-Type: text/plain; charset=utf-8
+
+Here it is.
+--mix-08
+Content-Type: image/png; name="dot.png"
+Content-Disposition: attachment; filename="dot.png"
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAMElEQVR42mNkYPj/n4EIwMgwasCo
+AaMGjBowasCoAaMGjBowasCoAaMGjBowasCoAQDdEh/xoUGSGgAAAABJRU5ErkJggg==
+--mix-08--

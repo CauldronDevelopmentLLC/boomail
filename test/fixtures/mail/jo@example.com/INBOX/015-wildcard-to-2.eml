@@ -1,0 +1,11 @@
+From: Shop <orders@shop.example>
+To: Joe <shopping@jo.example.com>
+Subject: Order shipped
+Date: Tue, 13 Oct 2026 16:30:00 +0000
+Message-ID: <ord-77@shop.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your order 77 has shipped.
+

@@ -1,0 +1,29 @@
+{
+  "name": "stopped-user",
+  "doc": "The user pressed Stop during a turn (POST /api/ai/chat/:id/stop).",
+  "request": {
+    "chatId": "c7",
+    "text": "Think about this slowly",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "text",
+      "data": {
+        "delta": "Let me think"
+      }
+    },
+    {
+      "event": "stopped",
+      "data": {
+        "reason": "user"
+      }
+    }
+  ]
+}

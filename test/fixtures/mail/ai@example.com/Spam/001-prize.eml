@@ -1,0 +1,30 @@
+Return-Path: <info@prize-center.example>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=none;
+	spf=softfail (mail.boomail.test: domain of transitioning info@prize-center.example does not designate 203.0.113.201 as permitted sender) smtp.mailfrom=info@prize-center.example;
+	dmarc=none header.from=prize-center.example
+X-Spam: Yes
+X-Rspamd-Score: 14.20
+X-Spamd-Result: default: True [14.20 / 15.00];
+	ABUSE_SURBL(5.00)[prize-center.example:url];
+	RBL_SPAMHAUS_XBL(4.00)[203.0.113.201:from];
+	R_SPF_SOFTFAIL(1.00)[~all];
+	SUBJ_ALL_CAPS(1.50)[];
+	MIME_HTML_ONLY(0.20)[];
+	FROM_EXCESS_BASE64(1.50)[];
+	R_DKIM_NA(0.00)[];
+	ASN(0.00)[asn:64512, ipnet:203.0.113.0/24, country:ZZ]
+Received: from unknown (unknown [203.0.113.201])
+	by mail.boomail.test (Postfix) with ESMTP id 7C0D2
+	for <ai@example.com>; Sat, 21 Nov 2026 02:14:55 +0000 (UTC)
+From: =?utf-8?B?UHJpemUgQ2VudGVy?= <info@prize-center.example>
+To: ai@example.com
+Subject: YOU HAVE WON A NEW PHONE
+Date: Sat, 21 Nov 2026 02:14:50 +0000
+Message-ID: <x9k2m@prize-center.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html><body><h1>Congratulations!</h1><p>You are our lucky winner. <a href="https://prize-center.example/claim?id=ai">Claim your phone</a> now, pay only 1.95 USD shipping.</p></body></html>

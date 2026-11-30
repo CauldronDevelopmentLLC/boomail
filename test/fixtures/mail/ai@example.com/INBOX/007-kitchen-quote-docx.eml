@@ -1,0 +1,88 @@
+Return-Path: <maria@lopezbuild.example>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=lopezbuild.example header.s=sel1 header.b=Kp3x9QaB;
+	spf=pass (mail.boomail.test: domain of maria@lopezbuild.example designates 198.51.100.61 as permitted sender) smtp.mailfrom=maria@lopezbuild.example;
+	dmarc=pass (policy=quarantine) header.from=lopezbuild.example
+X-Rspamd-Score: -1.20
+X-Spamd-Result: default: False [-1.20 / 15.00];
+	DMARC_POLICY_ALLOW(-0.50)[lopezbuild.example,quarantine];
+	R_DKIM_ALLOW(-0.20)[lopezbuild.example:s=sel1];
+	R_SPF_ALLOW(-0.20)[+ip4:198.51.100.61];
+	MIME_GOOD(-0.10)[multipart/mixed,text/plain];
+	MID_RHS_MATCH_FROM(0.00)[];
+	ASN(0.00)[asn:64500, ipnet:198.51.100.0/24, country:US]
+Received: from smtp.lopezbuild.example (smtp.lopezbuild.example [198.51.100.61])
+	by mail.boomail.test (Postfix) with ESMTPS id 7C1A2
+	for <ai@example.com>; Sun, 22 Nov 2026 00:20:07 +0000 (UTC)
+Received: from [10.0.0.23] (c-10-0-0-23.lopezbuild.example [10.0.0.23])
+	by smtp.lopezbuild.example (Postfix) with ESMTPSA id 1F0E9
+	for <ai@example.com>; Sat, 21 Nov 2026 16:20:03 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=lopezbuild.example; s=sel1;
+	h=from:to:subject:date:message-id:in-reply-to:references; bh=Zm9vYmFy; b=Kp3x9QaB
+From: Maria Lopez <maria@lopezbuild.example>
+To: ai@example.com
+Subject: Re: Kitchen renovation quote
+Date: Sat, 21 Nov 2026 16:20:00 -0800
+Message-ID: <kitchen-4@lopezbuild.example>
+In-Reply-To: <kitchen-3@example.com>
+References: <kitchen-1@example.com> <kitchen-2@lopezbuild.example>
+ <kitchen-3@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-ai-7"
+
+--mix-ai-7
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+thanks for the questions. The revised quote is attached: white oak
+cabinets, quartz countertops, total 18,450.00 USD. We can start on
+2027-01-11 if you confirm by 2026-12-18.
+
+Best,
+Maria
+
+On Fri, 13 Nov 2026 09:15 -0500, ai@example.com wrote:
+> Could you price white oak instead of maple, and quartz instead of
+> laminate? And when could you start?
+
+-- 
+Maria Lopez | Lopez Build | +1 555 0142
+--mix-ai-7
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document; name="revised-quote.docx"
+Content-Disposition: attachment; filename="revised-quote.docx"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAAAACAdV0xFPcvrwEAAK8BAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbDw/eG1sIHZl
+cnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04IiBzdGFuZGFsb25lPSJ5ZXMiPz4NCjxUeXBlcyB4
+bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL3BhY2thZ2UvMjAwNi9jb250
+ZW50LXR5cGVzIj48RGVmYXVsdCBFeHRlbnNpb249InJlbHMiIENvbnRlbnRUeXBlPSJhcHBsaWNh
+dGlvbi92bmQub3BlbnhtbGZvcm1hdHMtcGFja2FnZS5yZWxhdGlvbnNoaXBzK3htbCIvPjxEZWZh
+dWx0IEV4dGVuc2lvbj0ieG1sIiBDb250ZW50VHlwZT0iYXBwbGljYXRpb24veG1sIi8+PE92ZXJy
+aWRlIFBhcnROYW1lPSIvd29yZC9kb2N1bWVudC54bWwiIENvbnRlbnRUeXBlPSJhcHBsaWNhdGlv
+bi92bmQub3BlbnhtbGZvcm1hdHMtb2ZmaWNlZG9jdW1lbnQud29yZHByb2Nlc3NpbmdtbC5kb2N1
+bWVudC5tYWluK3htbCIvPjwvVHlwZXM+UEsDBBQAAAAAAACAdV2Vb45TKwEAACsBAAALAAAAX3Jl
+bHMvLnJlbHM8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCIgc3RhbmRhbG9uZT0i
+eWVzIj8+DQo8UmVsYXRpb25zaGlwcyB4bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1h
+dHMub3JnL3BhY2thZ2UvMjAwNi9yZWxhdGlvbnNoaXBzIj48UmVsYXRpb25zaGlwIElkPSJySWQx
+IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQv
+MjAwNi9yZWxhdGlvbnNoaXBzL29mZmljZURvY3VtZW50IiBUYXJnZXQ9IndvcmQvZG9jdW1lbnQu
+eG1sIi8+PC9SZWxhdGlvbnNoaXBzPlBLAwQUAAAACAAAgHVdno6Fwk4CAACzCAAAEQAAAHdvcmQv
+ZG9jdW1lbnQueG1stVbvT9swEP0+af/DKR8mkJImKR2gjBaxIaRJm1QGaJ+d5CBWHTuzLw3lr981
+KWWTilpQ+sWO8+Pd87vzvZydP5YK5midNHrsxYPIA9SZyaV+GHt3t1fBqQeOhM6FMhrH3gKddz75
++OGsSXKT1SVqAobQLmnGXkFUJWHosgJL4QamQs3P7o0tBfHSPoSNsXllTYbOcYRShcMoOg5LIbU3
+YcjU5IvlXC0H2w7TdkrDyVm4XrUhE1eJjBlVFh3aOXqTHxzwCb7WUuXLl6n7ZA31ylcQwC+cS4c5
+/KkNIVwHw2h4HESj0X8o4YpWtQ3wytgEZpJYBQ0WtZkLYnVBEMRDuFA5Wrghi0jvw79EYSFTkqX3
+oUCLIB1QgRzr3200kor2thEzyET6BkmkRnKwMDUIN2NAkZqaBhvZUqpW0yo1qfoNzbIYuJJ4uagY
+WdRkvC6DLy92Y7bTlr8TlhvCh88AO8JclKbmej24u7k8fB0uXJN7C8VLLI2SbaI/ibL6Arl0lXFC
+9cB76MdRNIiivjl/E2mX6gNXiBlaH5pCUlsxhz3QPvFHn/dB+7oWlp4gWyYTLZnK9UB25B/tReOp
+qktW+WFVFagwIyuzXuriyI/3IvCU+zGtCN9LLV3BG+iBb7yngrg11Iue8emuBMN159sKekNcrZAL
+wgTYWE6CKA7ieLCxHYtnn9vabWrbmkrS9WYYQYM4c4P3OcptwQ7SuQZfzIWSOfDZkgpaJ4yHQXy6
+kXBqd+T7U1gpoDVoH17z6We+jo/IdIXc/RGEL38bk79QSwECFAAUAAAAAAAAgHVdMRT3L68BAACv
+AQAAEwAAAAAAAAAAAAAAAAAAAAAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLAQIUABQAAAAAAACAdV2V
+b45TKwEAACsBAAALAAAAAAAAAAAAAAAAAOABAABfcmVscy8ucmVsc1BLAQIUABQAAAAIAACAdV2e
+joXCTgIAALMIAAARAAAAAAAAAAAAAAAAADQDAAB3b3JkL2RvY3VtZW50LnhtbFBLBQYAAAAAAwAD
+ALkAAACxBQAAAAA=
+--mix-ai-7--

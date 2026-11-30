@@ -1,0 +1,11 @@
+From: <<<broken
+To:
+Subject: Broken date and no end boundary
+Date: not a date at all
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="never-closed"
+
+--never-closed
+Content-Type: text/plain
+
+The closing boundary is missing.

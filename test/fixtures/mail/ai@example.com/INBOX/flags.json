@@ -1,0 +1,8 @@
+{
+  "001-genuine.eml": [
+    "seen"
+  ],
+  "008-offsite-html.eml": ["seen", "answered"],
+  "010-shipped-alias-html.eml": ["seen"],
+  "013-venue-contract-pdf.eml": ["flagged"]
+}

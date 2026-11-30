@@ -1,0 +1,32 @@
+{
+  "name": "stopped-signout",
+  "doc": "The session ended (sign out in another tab) during a turn.",
+  "request": {
+    "chatId": "c8",
+    "text": "Summarize this folder",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "list_messages",
+        "status": "running",
+        "summary": "Listing INBOX"
+      }
+    },
+    {
+      "event": "stopped",
+      "data": {
+        "reason": "signout"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+From: Acme Quotes <sales@acme.example>
+To: quotes@jo.example.com
+Subject: Your quote #5521
+Date: Tue, 13 Oct 2026 14:00:00 +0000
+Message-ID: <q5521@acme.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thanks for asking. Your quote for 12 widgets is $340, good for 30 days.
+

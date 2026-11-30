@@ -1,0 +1,45 @@
+{
+  "name": "pause-continue",
+  "doc": "Recorded from the fake provider script pause (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c6",
+    "action": "continue"
+  },
+  "events": [
+    {
+      "event": "text",
+      "data": {
+        "delta": "Sorry, I repeated myself. You have 8 folders."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 9000,
+        "completionTokens": 15,
+        "cost": 0.0009075
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 9000,
+        "limit": 1000000,
+        "percent": 0.9
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 14000,
+        "completionTokens": 415,
+        "cost": 0.0016075,
+        "toolCalls": 50,
+        "refs": []
+      }
+    }
+  ]
+}

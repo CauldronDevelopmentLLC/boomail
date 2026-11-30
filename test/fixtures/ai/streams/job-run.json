@@ -1,0 +1,108 @@
+{
+  "name": "job-run",
+  "doc": "The user clicked Start on job p3: progress steps, then the summary with citations.",
+  "request": {
+    "chatId": "c4",
+    "action": "start_job",
+    "jobId": "p3",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "tool",
+      "data": {
+        "id": "job_p3",
+        "name": "summarize_job",
+        "status": "running",
+        "summary": "Summarizing INBOX",
+        "progress": {
+          "done": 0,
+          "total": 6
+        }
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "job_p3",
+        "name": "summarize_job",
+        "status": "running",
+        "summary": "Summarizing INBOX",
+        "progress": {
+          "done": 3,
+          "total": 6
+        }
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "job_p3",
+        "name": "summarize_job",
+        "status": "done",
+        "summary": "Summarized 6 messages",
+        "progress": {
+          "done": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 12100,
+        "completionTokens": 300,
+        "cost": 0.00136
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "- Two invoices are due on 2026-12-01 [[INBOX/1762000001/1]] [[INBOX/1762000001/6]].\n- A bank mail fails DMARC; it is likely phishing [[INBOX/1762000001/4]]."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 4000,
+        "completionTokens": 80,
+        "cost": 0.00044
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 4000,
+        "limit": 1000000,
+        "percent": 0.4
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 16100,
+        "completionTokens": 380,
+        "cost": 0.0018,
+        "toolCalls": 1,
+        "refs": [
+          "INBOX/1762000001/1",
+          "INBOX/1762000001/2",
+          "INBOX/1762000001/3",
+          "INBOX/1762000001/4",
+          "INBOX/1762000001/5",
+          "INBOX/1762000001/6"
+        ]
+      }
+    }
+  ]
+}

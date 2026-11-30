@@ -1,0 +1,11 @@
+From: Bob Sender <bob@example.com>
+To: Test User <test@example.com>
+Subject: Please confirm
+Date: Thu, 05 Nov 2026 15:00:00 +0000
+Message-ID: <receipt-1@boomail.test>
+Disposition-Notification-To: Bob Sender <bob@example.com>
+Importance: high
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Please let me know that you saw this.

@@ -1,0 +1,12 @@
+From: Bo Example <bo@example.net>
+To: ann@example.com
+Subject: Signed form
+Date: Mon, 26 Oct 2026 09:00:00 +0000
+Message-ID: <form@example.net>
+Disposition-Notification-To: bo@example.net
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Please confirm.
+

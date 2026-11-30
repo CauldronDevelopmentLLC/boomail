@@ -1,0 +1,79 @@
+{
+  "name": "tool-error",
+  "doc": "A tool step that fails (bad arguments), then the answer.",
+  "request": {
+    "chatId": "c1",
+    "text": "Read the first message",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "read_message",
+        "status": "running",
+        "summary": "Reading a message"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "read_message",
+        "status": "error",
+        "summary": "ref: Has the wrong format."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2400,
+        "completionTokens": 20,
+        "cost": 0.00025
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "Which message do you mean?"
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2600,
+        "completionTokens": 15,
+        "cost": 0.0002675
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2600,
+        "limit": 1000000,
+        "percent": 0.26
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 5000,
+        "completionTokens": 35,
+        "cost": 0.0005175,
+        "toolCalls": 1,
+        "refs": []
+      }
+    }
+  ]
+}

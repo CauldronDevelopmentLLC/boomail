@@ -1,0 +1,39 @@
+Return-Path: <dana@acme-corp.example>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=pass header.d=acme-corp.example header.s=google header.b=Rw2pL8sD;
+	spf=pass (mail.boomail.test: domain of dana@acme-corp.example designates 192.0.2.77 as permitted sender) smtp.mailfrom=dana@acme-corp.example;
+	dmarc=pass (policy=none) header.from=acme-corp.example
+X-Rspamd-Score: -2.10
+X-Spamd-Result: default: False [-2.10 / 15.00];
+	DMARC_POLICY_ALLOW(-0.50)[acme-corp.example,none];
+	R_DKIM_ALLOW(-0.20)[acme-corp.example:s=google];
+	R_SPF_ALLOW(-0.20)[+ip4:192.0.2.77];
+	KNOWN_SENDER(-1.50)[];
+	MIME_HTML_ONLY(0.20)[];
+	HAS_LINKS(0.00)[]
+Received: from mail-out.acme-corp.example (mail-out.acme-corp.example [192.0.2.77])
+	by mail.boomail.test (Postfix) with ESMTPS id 7C1A5
+	for <ai@example.com>; Sun, 22 Nov 2026 07:30:04 +0000 (UTC)
+Received: by mail-out.acme-corp.example with HTTP; Sun, 22 Nov 2026 08:30:01 +0100
+From: Dana Whitfield <dana@acme-corp.example>
+To: ai@example.com
+Cc: Tom Becker <tom@acme-corp.example>
+Subject: Team offsite in January
+Date: Sun, 22 Nov 2026 08:30:00 +0100
+Message-ID: <offsite-1@acme-corp.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html><body style="font-family:Arial,sans-serif">
+<p>Hi both,</p>
+<p>we need to pick a venue for the <b>team offsite</b> on 14 to 16 January. My short list:</p>
+<ul>
+<li><a href="https://lakeside-lodge.example/groups">Lakeside Lodge</a>: 9,840 EUR, 18 rooms, lake view</li>
+<li><a href="https://www.hotel-brandt.example/meetings?ref=acme">Hotel Brandt</a>: 11,200 EUR, in town, no rooms on the 16th</li>
+<li><a href="https://alpenhof.example/en/seminar">Alpenhof</a>: 8,900 EUR, 2 hours by train</li>
+</ul>
+<p>Which one do you prefer? I would like to book this week.</p>
+<p>Dana<br>Acme Corp, People team<br><a href="https://acme-corp.example">acme-corp.example</a></p>
+</body></html>

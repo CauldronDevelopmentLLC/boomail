@@ -1,0 +1,28 @@
+{
+  "name": "compact",
+  "doc": "The compact model summarizes the old exchanges into one note (Compact button, or autoCompact before a call over 80%).",
+  "calls": [
+    {
+      "expect": {
+        "model": "meta/muse-ember",
+        "tools": false
+      },
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Summary so far: the user asked about Northwind invoices 2026-117 and 2026-118 ({{ref:INBOX:1}}, {{ref:INBOX:6}}); a reply draft was suggested. Open task: pay by 2026-12-01."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 40000,
+          "completionTokens": 60,
+          "cost": 0.00403
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

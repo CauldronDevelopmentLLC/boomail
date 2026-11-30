@@ -1,0 +1,23 @@
+From: Lee Example <lee@example.org>
+To: FSB Members <fsb@lists.example.org>
+Subject: [FSB] Build farm is down
+Date: Wed, 07 Oct 2026 10:00:00 +0000
+Message-ID: <fsb-2@lists.example.org>
+List-Id: Free Software Builders <fsb.lists.example.org>
+List-Post: <mailto:fsb@lists.example.org>
+List-Help: <mailto:fsb-request@lists.example.org?subject=help>
+List-Subscribe: <https://lists.example.org/mailman/listinfo/fsb>, <mailto:fsb-request@lists.example.org?subject=subscribe>
+List-Unsubscribe: <https://lists.example.org/mailman/options/fsb>, <mailto:fsb-request@lists.example.org?subject=unsubscribe>
+List-Archive: <https://lists.example.org/pipermail/fsb/>
+List-Owner: <mailto:fsb-owner@lists.example.org>
+Precedence: list
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Build farm is down.
+
+-- 
+FSB mailing list
+https://lists.example.org/mailman/listinfo/fsb
+

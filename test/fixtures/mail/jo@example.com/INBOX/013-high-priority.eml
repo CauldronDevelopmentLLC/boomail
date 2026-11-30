@@ -1,0 +1,14 @@
+From: Monitor <alerts@example.net>
+To: Jo Example <jo@example.com>
+Subject: URGENT: disk 92% full on mail1
+Date: Mon, 12 Oct 2026 03:12:00 +0000
+Message-ID: <alert-881@example.net>
+X-Priority: 1 (Highest)
+Importance: High
+Priority: urgent
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+/var/mail is at 92%. Please clean up before it fills.
+

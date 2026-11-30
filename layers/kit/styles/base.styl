@@ -1,0 +1,13 @@
+// Global base styles, loaded once through layers/kit/nuxt.config.js. The kit
+// owns the app's base font. Colors stay with the theme tokens.
+@import './kit.styl'
+
+// No default body margin: the app fills the window (100vh), so the browser's
+// 8px margin would add a page scrollbar.
+html, body
+  margin 0
+  padding 0
+  font-family $font-sans
+
+code, kbd, samp, pre
+  font-family $font-mono

@@ -1,0 +1,17 @@
+node_modules/
+.nuxt/
+.nuxt-*/
+.output/
+.output-*/
+.data/
+.cache/
+coverage/
+dist/
+*.log
+.env
+.env.*
+.DS_Store
+test-results/
+playwright-report/
+test-results-*/
+releases/

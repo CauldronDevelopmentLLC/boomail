@@ -1,0 +1,16 @@
+From: Jo Example <jo@example.com>
+To: Sid Example <sid@example.com>
+Cc: Dan Example <dan@example.com>
+Subject: Re: Server migration plan
+Date: Tue, 06 Oct 2026 11:00:00 +0000
+Message-ID: <mig-2@example.com>
+In-Reply-To: <mig-1@example.com>
+References: <mig-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Looks good. Lower the DNS TTL a day before.
+
+> 2. Switch DNS.
+

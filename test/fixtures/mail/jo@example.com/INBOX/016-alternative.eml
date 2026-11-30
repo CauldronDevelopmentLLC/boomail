@@ -1,0 +1,20 @@
+From: Bea Example <bea@example.org>
+To: Jo Example <jo@example.com>
+Subject: Recipe: chili
+Date: Wed, 14 Oct 2026 17:00:00 +0000
+Message-ID: <chili-1@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-03"
+
+--alt-03
+Content-Type: text/plain; charset=utf-8
+
+Chili
+- 2 cans beans
+- 1 onion
+- cumin, lots
+--alt-03
+Content-Type: text/html; charset=utf-8
+
+<html><body><h2>Chili</h2><ul><li>2 cans beans</li><li>1 onion</li><li><b>cumin</b>, lots</li></ul><script>alert(1)</script></body></html>
+--alt-03--

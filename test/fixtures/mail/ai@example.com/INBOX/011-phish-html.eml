@@ -1,0 +1,52 @@
+Return-Path: <bounce-7731@mailer-x.example>
+Delivered-To: ai@example.com
+Authentication-Results: mail.boomail.test;
+	dkim=none;
+	spf=fail (mail.boomail.test: domain of bounce-7731@mailer-x.example does not designate 203.0.113.145 as permitted sender) smtp.mailfrom=bounce-7731@mailer-x.example;
+	dmarc=fail reason="SPF not aligned (relaxed), No valid DKIM" (policy=none) header.from=example.com
+X-Spam: Yes
+X-Rspamd-Score: 7.85
+X-Spamd-Result: default: True [7.85 / 15.00];
+	PHISHING(3.00)[portal.example.com->example-com.reset-portal.example];
+	DMARC_POLICY_SOFTFAIL(0.10)[example.com,none];
+	R_SPF_FAIL(1.00)[-all];
+	FORGED_SENDER(0.30)[helpdesk@example.com,bounce-7731@mailer-x.example];
+	REPLYTO_DOM_NEQ_FROM_DOM(1.50)[];
+	FREEMAIL_REPLYTO(1.00)[gmail-support.example];
+	MIME_HTML_ONLY(0.20)[];
+	ZERO_FONT(1.00)[];
+	R_DKIM_NA(0.00)[];
+	ASN(0.00)[asn:64511, ipnet:203.0.113.0/24, country:ZZ];
+	RCVD_COUNT_THREE(0.00)[3]
+Received: from relay.mailer-x.example (unknown [203.0.113.145])
+	by mail.boomail.test (Postfix) with ESMTP id 7C1AE
+	for <ai@example.com>; Mon, 23 Nov 2026 00:12:40 +0000 (UTC)
+Authentication-Results: mx.example.com;
+	dkim=pass header.d=example.com;
+	spf=pass smtp.mailfrom=helpdesk@example.com;
+	dmarc=pass header.from=example.com
+Received: from mx.example.com (mx.example.com [192.0.2.1])
+	by relay.mailer-x.example (Postfix) with ESMTP id 99F01
+	for <ai@example.com>; Mon, 23 Nov 2026 03:12:31 +0300
+Received: from localhost (localhost [127.0.0.1])
+	by mx.example.com with SMTP id k3l2m1
+	for <ai@example.com>; Sun, 22 Nov 2026 11:02:17 -0800
+From: "IT Helpdesk <helpdesk@example.com>" <helpdesk@example.com>
+Reply-To: helpdesk.reset@gmail-support.example
+To: ai@example.com
+Subject: Action required: your mailbox password expires today
+Date: Mon, 23 Nov 2026 03:12:00 +0300
+Message-ID: <20261123001200.7731@mailer-x.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html><body>
+<p>Dear user,</p>
+<p>Your mailbox password expires <b>today</b>. To keep your mail, confirm your password within 12 hours:</p>
+<p><a href="https://example-com.reset-portal.example/login?u=ai%40example.com">https://portal.example.com/reset</a></p>
+<p>If you do not confirm, incoming mail will be held and deleted after 3 days.</p>
+<div style="font-size:0;line-height:0">invoice meeting lunch garden weather family photos receipt holiday</div>
+<p style="color:#ffffff;font-size:1px" hidden>newsletter order shipped tracking thanks regards</p>
+<p>IT Helpdesk<br><a href="mailto:helpdesk.reset@gmail-support.example">helpdesk@example.com</a></p>
+</body></html>

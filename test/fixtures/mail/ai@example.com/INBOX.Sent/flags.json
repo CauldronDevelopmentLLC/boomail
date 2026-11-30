@@ -1,0 +1,8 @@
+{
+  "001-kitchen-request.eml": ["seen"],
+  "002-kitchen-questions.eml": ["seen"],
+  "003-offsite-reply.eml": ["seen"],
+  "004-heating-repair.eml": ["seen"],
+  "005-invoice-question.eml": ["seen"],
+  "006-order-address.eml": ["seen"]
+}

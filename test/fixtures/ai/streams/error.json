@@ -1,0 +1,24 @@
+{
+  "name": "error",
+  "doc": "Recorded from the fake provider script errors (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c10",
+    "text": "Hello",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "error",
+      "data": {
+        "code": "AI_CREDIT",
+        "message": "Out of OpenRouter credit."
+      }
+    }
+  ]
+}

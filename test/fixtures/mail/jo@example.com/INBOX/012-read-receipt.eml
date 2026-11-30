@@ -1,0 +1,13 @@
+From: Office Manager <office@example.com>
+To: Jo Example <jo@example.com>
+Subject: Please confirm: new door codes
+Date: Sun, 11 Oct 2026 08:30:00 +0000
+Message-ID: <mdn-1@example.com>
+Disposition-Notification-To: Office Manager <office@example.com>
+Return-Receipt-To: office@example.com
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+The door codes change on Monday. Please confirm you got this message.
+

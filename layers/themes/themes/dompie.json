@@ -1,0 +1,31 @@
+{
+  "id": "dompie",
+  "name": "Dompie",
+  "base": "light",
+  "source": "SquirrelMail themes/dompie_theme.php, M.J. Prinsen, 2001; accent changed from $color[10] #c0c0c0 to #294763 (user decision)",
+  "colors": {
+    "titleBar": "#999999",
+    "error": "#cc0000",
+    "folderPane": "#294763",
+    "background": "#ffffff",
+    "listHeader": "#c0c0c0",
+    "folderText": "#ffffff",
+    "link": "#000000",
+    "text": "#000000",
+    "accent": "#294763",
+    "specialFolder": "#a7c5f3",
+    "altRow": "#c0c0c0",
+    "quote1": "#800000",
+    "quote2": "#ff0000",
+    "noSelectFolder": "#788dd0",
+    "surface": "#ffffff",
+    "border": "#999999",
+    "muted": "#555555",
+    "focus": "#294763",
+    "onAccent": "#ffffff",
+    "onTitleBar": "#000000",
+    "danger": "#cc0000",
+    "success": "#294763",
+    "shadow": "#00000033"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "slow",
+  "doc": "Text with pauses between chunks, to test Stop, Esc (closed request), New chat and sign out during a turn.",
+  "calls": [
+    {
+      "chunks": [
+        {
+          "type": "text",
+          "text": "Let me think"
+        },
+        {
+          "type": "wait",
+          "ms": 200
+        },
+        {
+          "type": "text",
+          "text": " about that"
+        },
+        {
+          "type": "wait",
+          "ms": 5000
+        },
+        {
+          "type": "text",
+          "text": " some more."
+        },
+        {
+          "type": "usage",
+          "promptTokens": 2000,
+          "completionTokens": 10,
+          "cost": 0.000205
+        },
+        {
+          "type": "done",
+          "finish": "stop"
+        }
+      ]
+    }
+  ]
+}

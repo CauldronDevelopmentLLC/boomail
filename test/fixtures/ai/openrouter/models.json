@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005"
+      },
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "max_tokens"
+      ]
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "context_length": 1050000,
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+      },
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "structured_outputs"
+      ]
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Anthropic: Claude Opus 5.5",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002"
+      },
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+      },
+      "supported_parameters": [
+        "tools",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "example/no-tools-1",
+      "name": "Example: No Tools 1",
+      "context_length": 32000,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "supported_parameters": [
+        "max_tokens"
+      ]
+    }
+  ]
+}

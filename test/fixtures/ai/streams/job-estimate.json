@@ -1,0 +1,142 @@
+{
+  "name": "job-estimate",
+  "doc": "Recorded from the fake provider script summarize-job (layers/ai/test/agent/streams.js).",
+  "request": {
+    "chatId": "c4",
+    "text": "Summarize my inbox",
+    "context": {
+      "view": "list",
+      "folder": "INBOX",
+      "selection": [],
+      "message": null,
+      "draft": null
+    }
+  },
+  "events": [
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2400,
+        "completionTokens": 15,
+        "cost": 0.0002475
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2400,
+        "limit": 1000000,
+        "percent": 0.24
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "search",
+        "status": "running",
+        "summary": "Searching INBOX"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_1",
+        "name": "search",
+        "status": "done",
+        "summary": "Counted INBOX: 13 messages"
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2600,
+        "completionTokens": 25,
+        "cost": 0.0002725
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2600,
+        "limit": 1000000,
+        "percent": 0.26
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "summarize_job",
+        "status": "running",
+        "summary": "Estimating a summary of INBOX"
+      }
+    },
+    {
+      "event": "proposal",
+      "data": {
+        "proposal": {
+          "kind": "job",
+          "id": "p3",
+          "scope": "folder",
+          "filter": {
+            "folder": "INBOX",
+            "where": "all"
+          },
+          "detail": "brief",
+          "messages": 13,
+          "batches": 1,
+          "model": "meta/muse-ember",
+          "estPromptTokens": 9450,
+          "estCost": 0.001205
+        }
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "id": "call_2",
+        "name": "summarize_job",
+        "status": "done",
+        "summary": "Estimated 13 messages"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "delta": "That is 13 messages. Start the job in the card when you are ready."
+      }
+    },
+    {
+      "event": "usage",
+      "data": {
+        "model": "meta/muse-ember",
+        "promptTokens": 2800,
+        "completionTokens": 20,
+        "cost": 0.00029
+      }
+    },
+    {
+      "event": "context",
+      "data": {
+        "used": 2800,
+        "limit": 1000000,
+        "percent": 0.28
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "model": "meta/muse-ember",
+        "effort": "medium",
+        "promptTokens": 7800,
+        "completionTokens": 60,
+        "cost": 0.00081,
+        "toolCalls": 2,
+        "refs": []
+      }
+    }
+  ]
+}

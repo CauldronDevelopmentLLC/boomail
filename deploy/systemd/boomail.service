@@ -1,0 +1,82 @@
+# boomail webmail. Install as /etc/systemd/system/boomail.service.
+# Node 20 serves the built app (.output/) on 127.0.0.1:3100. Apache proxies to it.
+#
+# boomail changes passwords by writing the Dovecot passdb itself, so that
+# one directory is writable (ReadWritePaths=, plus group boomail and g+w from
+# `stage.sh passwd`). Everything else is read-only, and the service never
+# gains privileges: NoNewPrivileges=yes, no capabilities, a system call
+# filter, loopback-only networking.
+# MemoryDenyWriteExecute= is left out on purpose: Node's JIT needs W+X memory.
+#
+# The assistant (`stage.sh ai`) adds the drop-in boomail.service.d/50-boomail-ai.conf
+# (deploy/systemd/boomail-ai.conf): it lifts the loopback-only IP filter so
+# boomail can reach the model provider. It reads /etc/boomail/secret and
+# /etc/boomail/ai.json, which stay read-only here.
+
+[Unit]
+Description=boomail webmail
+Documentation=file:///opt/boomail/current/deploy/RUNBOOK.md
+After=network.target dovecot.service postfix.service
+
+[Service]
+Type=simple
+User=boomail
+Group=boomail
+WorkingDirectory=/opt/boomail/current
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3100
+Environment=NITRO_HOST=127.0.0.1
+Environment=NITRO_PORT=3100
+EnvironmentFile=/etc/boomail/boomail.env
+ExecStart=/usr/bin/node /opt/boomail/current/.output/server/index.mjs
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=20s
+
+# Writable state: /var/lib/boomail (prefs, sessions, uploads).
+StateDirectory=boomail
+StateDirectoryMode=0700
+LogsDirectory=boomail
+LogsDirectoryMode=0750
+RuntimeDirectory=boomail
+RuntimeDirectoryMode=0700
+UMask=0077
+
+# Hardening. Writable: StateDirectory, LogsDirectory, RuntimeDirectory, and
+# the passdb directory only.
+ProtectSystem=strict
+ReadWritePaths=/var/www/etc/dovecot
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+SystemCallErrorNumber=EPERM
+# AF_INET/AF_INET6 for Apache, IMAP, SMTP and ManageSieve on loopback; AF_UNIX for local logging.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressAllow=localhost
+IPAddressDeny=any
+RemoveIPC=yes
+KeyringMode=private
+LimitNOFILE=4096
+TasksMax=256
+MemoryMax=1G
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,49 @@
+# boomail submission service: 127.0.0.1:10587, for boomail only.
+# Append these lines to /etc/postfix/master.cf. Do not change the public
+# "587 inet" or "smtps inet" lines.
+#
+# boomail connects without STARTTLS and logs in with AUTH PLAIN as the user.
+# Postfix refuses a sender address the login does not own. The owners of an
+# address are the union of these lookups:
+#   valias.txt with the full address, followed up to 4 hops
+#                                             (exact aliases and alias chains,
+#                                              such as a@x -> b@y -> login)
+#   valias.txt with "@domain", then 1 more hop (catch-all aliases, through
+#                                              boomail-sender-domain.regexp)
+#   valias.txt, then "@domain" of the result  (an alias into a catch-all domain)
+#   boomail-sender-self.regexp                (every login owns its own address)
+# smtpd stops at the first key that answers, and the self map answers every
+# full address, so every lookup has to happen inside the union. A hop that
+# returns several addresses (a@x -> b@y,c@z) is not followed further: pipemap
+# looks up the whole list as one key.
+#
+# Each -o below overrides a global setting from `postconf -n` that would
+# otherwise apply here:
+#   smtpd_tls_auth_only=yes, smtpd_sasl_security_options=noplaintext
+#                              -> AUTH PLAIN in the clear on loopback
+#   smtpd_tls_security_level=may (the cert names the public host name)
+#                              -> none: loopback, no STARTTLS offered
+#   smtpd_helo/sender/recipient/relay_restrictions start with
+#   permit_mynetworks, and 127.0.0.0/8 is in mynetworks
+#                              -> every list here needs a SASL login
+#   smtpd_client_event_limit_exceptions=$mynetworks
+#                              -> set to 127.0.0.1 on purpose: every boomail
+#                                 user arrives from 127.0.0.1, so the per-client
+#                                 rate limits would throttle all users together
+# Kept from the global config on purpose: smtpd_milters (OpenDKIM :12345 and
+# rspamd :11332), message_size_limit, smtpd_helo_required, smtpd_sasl_type
+# and smtpd_sasl_path (Dovecot auth).
+127.0.0.1:10587 inet n  -       n       -       -       smtpd
+  -o syslog_name=postfix/boomail
+  -o smtpd_tls_security_level=none
+  -o smtpd_tls_auth_only=no
+  -o smtpd_sasl_auth_enable=yes
+  -o smtpd_sasl_security_options=noanonymous
+  -o smtpd_client_restrictions=permit_sasl_authenticated,reject
+  -o smtpd_helo_restrictions=
+  -o smtpd_sender_login_maps=unionmap:{hash:/var/www/etc/postfix/valias.txt,pipemap:{hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt},pipemap:{hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt},pipemap:{hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt},pipemap:{regexp:/etc/postfix/boomail-sender-domain.regexp,hash:/var/www/etc/postfix/valias.txt},pipemap:{regexp:/etc/postfix/boomail-sender-domain.regexp,hash:/var/www/etc/postfix/valias.txt,hash:/var/www/etc/postfix/valias.txt},pipemap:{hash:/var/www/etc/postfix/valias.txt,regexp:/etc/postfix/boomail-sender-domain.regexp,hash:/var/www/etc/postfix/valias.txt},regexp:/etc/postfix/boomail-sender-self.regexp}
+  -o smtpd_sender_restrictions=reject_sender_login_mismatch,permit_sasl_authenticated,reject
+  -o smtpd_recipient_restrictions=permit_sasl_authenticated,reject
+  -o smtpd_relay_restrictions=permit_sasl_authenticated,reject
+  -o smtpd_client_event_limit_exceptions=127.0.0.1
+  -o milter_macro_daemon_name=ORIGINATING

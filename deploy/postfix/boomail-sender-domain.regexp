@@ -1,0 +1,6 @@
+# /etc/postfix/boomail-sender-domain.regexp (root:root, 0644)
+# Used by smtpd_sender_login_maps on the boomail submission service, inside
+# pipemap:{regexp:this,hash:valias.txt}. It turns user@domain into @domain, so
+# a catch-all alias such as "@example.com owner@example.org" gives its owner
+# every address in that domain.
+/^[^@]+(@[^@]+)$/	${1}

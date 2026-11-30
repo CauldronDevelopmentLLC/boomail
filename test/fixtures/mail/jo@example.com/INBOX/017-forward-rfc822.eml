@@ -1,0 +1,36 @@
+From: Dan Example <dan@example.com>
+To: Jo Example <jo@example.com>
+Subject: Fwd: Domain renewal
+Date: Thu, 15 Oct 2026 09:09:00 +0000
+Message-ID: <fwd-1@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fwd-04"
+
+--fwd-04
+Content-Type: text/plain; charset=utf-8
+
+See below. Do we still need this one?
+--fwd-04
+Content-Type: message/rfc822
+Content-Disposition: inline
+
+From: Registrar <billing@registrar.example>
+To: dan@example.com
+Subject: Domain renewal
+Date: Wed, 14 Oct 2026 04:00:00 +0000
+Message-ID: <renew-9@registrar.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="inner-05"
+
+--inner-05
+Content-Type: text/plain; charset=utf-8
+
+example.net expires in 30 days.
+--inner-05
+Content-Type: text/csv; name="domains.csv"
+Content-Disposition: attachment; filename="domains.csv"
+
+domain,expires
+example.net,2026-11-13
+--inner-05--
+--fwd-04--
